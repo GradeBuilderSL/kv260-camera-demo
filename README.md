@@ -1,6 +1,8 @@
-# Kria Camera Demo & DPU Benchmark
+# Kria KV260 camera demo and DPU benchmark
 
 Real-time object classification demo and DPU performance benchmarking suite for the AMD Xilinx Kria KV260 Vision AI Starter Kit, combining Intel RealSense camera integration with Vitis AI inference and layer-by-layer profiling via vaitrace.
+
+> This demo uses the AMD DPU. For our own open-source accelerator on the same board see [Cormorant](https://github.com/GradeBuilderSL/cormorant).
 
 ## Platform Setup
 
@@ -79,8 +81,8 @@ ssh ubuntu@192.168.100.8 "cd ~/kria-camera-demo && sudo /usr/local/share/pynq-ve
 ### On Your Development Machine
 
 ```bash
-git clone <repository-url>
-cd kria-camera-demo
+git clone https://github.com/GradeBuilderSL/kv260-camera-demo.git
+cd kv260-camera-demo
 ```
 
 Model files are not included in the repo. See [Downloading Models](#downloading-models) below.
